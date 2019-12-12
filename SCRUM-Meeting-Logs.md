@@ -1,6 +1,7 @@
                             ----------SCRUM Meeting Session Logs For Project 2, Team "Babbage"----------
                                                 By SCRUM Master John Mulloy
 
+-----------------------------------------------------------------------------------------------------------------------
 SCRUM Meeting 0: 12/11/2019 --->
 
 Meeting Started: 3:25pm
