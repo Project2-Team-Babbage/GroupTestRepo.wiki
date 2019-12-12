@@ -36,3 +36,40 @@ should be pushed to the github
 
 Meeting Ended: 3:47pm
 ----------------------------------------------------------------------------------------------------------------------
+
+date:12/12/2019
+
+meeting start: ~4:00pm
+
+we set up admin forums
+
+Robia needs to join our groups
+
+define if we're going to pursue the bonus criteria
+
+scheadule appointment with the client
+
+-we will go over with the ERD
+
+-ask the client what is the criteria for searches that need to be tracked
+	-wire frame UI
+	-go over ERD with point of contact (POC)
+
+for every search made by patient, make record of search type
+
+customer surveys will implement a doctor surveys and a office surveys
+
+client criteria to tackle:
+C1 & C2
+D1 & D2
+
+(nail down the field names pretty quickly on objects)
+
+will have a master orgs will have security and objects w/ fields
+	-everyone will have sandbox orgs
+
+will asign tasks next meeting
+
+meeting ending: 4:33pm
+
+-------------------------------------------------------------------------------------------------------------------------
