@@ -73,3 +73,23 @@ will asign tasks next meeting
 meeting ending: 4:33pm
 
 -------------------------------------------------------------------------------------------------------------------------
+
+12/16/2019
+
+start time: 2:38pm
+
+Today:
+-Robia is not here today
+-Ben looked up more about communities and the master org
+-Ben and Jonathan finished putting the nessesary fields together
+
+-Keaton went over customer objectives and doctor objectives both 1&2 for each
+-Keaton updated the Trello board and is open to modifications
+-Keaton after creating the community user org, after the master detail relationships are set up, after the community users are set up, Keaton is going to go into the Git up, into the Wiki to create the master detail relationships documentation purposes
+
+-Simon worked on the ERD with Ben and Jonathan
+
+-John put scrum notes into the wiki, as always
+-John looked at Trello board to see his assignment
+
+***end time: 2:48pm
